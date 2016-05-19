@@ -1,5 +1,6 @@
-Android Quote Display Apps User Manual
-======================================
+Android Quote Display Apps
+==========================
+
 The following are short instructions for using the apps:
 
 ## Random Quotes App
